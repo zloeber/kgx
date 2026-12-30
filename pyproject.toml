@@ -13,8 +13,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff", "mcp"]
-mcp = ["mcp"]
+dev = ["pytest", "ruff", "mcp>=2"]
+mcp = ["mcp>=2"]
 
 [project.scripts]
 kgx = "kgx.cli.main:app"

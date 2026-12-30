@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 from kgx.core.pack.editor import PackEditor
 from kgx.core.pack.loader import load_pack_directory
@@ -11,7 +11,7 @@ from kgx.core.pack.validator import validate_pack_directory
 from kgx.core.search.keyword import SearchHit, keyword_search
 from kgx.mcp.paths import resolve_pack_directory
 
-mcp = FastMCP(
+mcp = MCPServer(
     "kgx",
     instructions=(
         "kgx knowledge-pack tools. Each tool takes a pack_path pointing at a directory "
